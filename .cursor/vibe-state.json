@@ -1,0 +1,26 @@
+{
+  "mode": "bootstrap",
+  "phase": "intake",
+  "bootstrapComplete": false,
+  "appName": "",
+  "stack": {
+    "layers": {},
+    "presetId": null,
+    "resolvedTemplate": null,
+    "resolveMode": null,
+    "displayName": "",
+    "confirmed": false,
+    "lockedAt": null
+  },
+  "currentFeature": null,
+  "features": [],
+  "slices": [],
+  "gates": {
+    "stackConfirmed": false,
+    "planApproved": false,
+    "reviewPassed": false,
+    "testsPassed": false,
+    "uatApproved": false
+  },
+  "history": []
+}

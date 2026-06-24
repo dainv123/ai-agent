@@ -1,0 +1,9 @@
+packages:
+  - packages/cli
+  - packages/templates/vue-hono
+  - packages/templates/vue-hono/apps/*
+  - packages/templates/react-express
+  - packages/templates/react-express/apps/*
+  - packages/templates/nextjs-fullstack
+  - expense-demo
+  - expense-demo/apps/*

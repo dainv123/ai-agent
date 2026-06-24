@@ -1,0 +1,12 @@
+---
+description: Vue + Hono template conventions
+globs: apps/**
+alwaysApply: false
+---
+
+# vue-hono conventions
+
+- API routes: `apps/api/src/app.ts` hoặc tách `apps/api/src/routes/`
+- Vue pages: `apps/web/src/pages/`
+- Shared types: thêm `packages/shared` khi cần (phase 2)
+- Chạy dev: `pnpm dev` từ template root

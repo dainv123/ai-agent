@@ -1,0 +1,118 @@
+{
+  "layers": {
+    "frontend": {
+      "labelVi": "Giao diện (Frontend)",
+      "options": [
+        { "id": "vue3", "labelVi": "Vue 3 — dễ học" },
+        { "id": "react", "labelVi": "React — phổ biến" },
+        { "id": "nextjs", "labelVi": "Next.js — web + API một gói" }
+      ],
+      "allowCustom": true,
+      "customHintVi": "Nhập tên công nghệ (vd: Svelte, Angular)"
+    },
+    "backend": {
+      "labelVi": "Máy chủ API (Backend)",
+      "options": [
+        { "id": "hono", "labelVi": "Hono — nhẹ, nhanh" },
+        { "id": "express", "labelVi": "Express — quen thuộc" },
+        { "id": "next-api", "labelVi": "Next.js API routes" }
+      ],
+      "allowCustom": true,
+      "customHintVi": "Nhập tên framework API"
+    },
+    "database": {
+      "labelVi": "Cơ sở dữ liệu",
+      "options": [
+        { "id": "sqlite", "labelVi": "SQLite — đơn giản, local" },
+        { "id": "postgres", "labelVi": "PostgreSQL — production" }
+      ],
+      "allowCustom": true,
+      "customHintVi": "Nhập loại database"
+    },
+    "orm": {
+      "labelVi": "ORM",
+      "options": [
+        { "id": "prisma", "labelVi": "Prisma" },
+        { "id": "drizzle", "labelVi": "Drizzle" }
+      ],
+      "allowCustom": true,
+      "customHintVi": "Nhập ORM"
+    },
+    "unitTest": {
+      "labelVi": "Test unit",
+      "options": [{ "id": "vitest", "labelVi": "Vitest" }],
+      "allowCustom": true,
+      "customHintVi": "Nhập test runner"
+    },
+    "e2e": {
+      "labelVi": "Test E2E",
+      "options": [{ "id": "playwright", "labelVi": "Playwright" }],
+      "allowCustom": true,
+      "customHintVi": "Nhập công cụ E2E"
+    }
+  },
+  "presets": {
+    "vue-hono": {
+      "displayNameVi": "Vue + API riêng (khuyên dùng)",
+      "layers": {
+        "frontend": "vue3",
+        "backend": "hono",
+        "database": "sqlite",
+        "orm": "prisma",
+        "unitTest": "vitest",
+        "e2e": "playwright"
+      }
+    },
+    "react-express": {
+      "displayNameVi": "React + API riêng",
+      "layers": {
+        "frontend": "react",
+        "backend": "express",
+        "database": "sqlite",
+        "orm": "prisma",
+        "unitTest": "vitest",
+        "e2e": "playwright"
+      }
+    },
+    "nextjs-fullstack": {
+      "displayNameVi": "Next.js all-in-one",
+      "layers": {
+        "frontend": "nextjs",
+        "backend": "next-api",
+        "database": "sqlite",
+        "orm": "prisma",
+        "unitTest": "vitest",
+        "e2e": "playwright"
+      }
+    }
+  },
+  "templateMatrix": {
+    "vue3+hono+sqlite+prisma+vitest+playwright": {
+      "templateDir": "vue-hono",
+      "resolveMode": "exact",
+      "scripts": { "dev": "pnpm dev", "test:unit": "pnpm test:unit", "test:e2e": "pnpm test:e2e", "test": "pnpm test" },
+      "ports": { "web": 5173, "api": 3001 },
+      "deploy": { "web": "vercel", "api": "railway" }
+    },
+    "react+express+sqlite+prisma+vitest+playwright": {
+      "templateDir": "react-express",
+      "resolveMode": "exact",
+      "scripts": { "dev": "pnpm dev", "test:unit": "pnpm test:unit", "test:e2e": "pnpm test:e2e", "test": "pnpm test" },
+      "ports": { "web": 5173, "api": 3001 },
+      "deploy": { "web": "vercel", "api": "railway" }
+    },
+    "nextjs+next-api+sqlite+prisma+vitest+playwright": {
+      "templateDir": "nextjs-fullstack",
+      "resolveMode": "exact",
+      "scripts": { "dev": "pnpm dev", "test:unit": "pnpm test:unit", "test:e2e": "pnpm test:e2e", "test": "pnpm test" },
+      "ports": { "web": 3000 },
+      "deploy": { "web": "vercel" }
+    }
+  },
+  "composeRules": {
+    "baseTemplates": { "split": "vue-hono", "monolith": "nextjs-fullstack" },
+    "layerOverlays": {
+      "express": "layers/backend-express"
+    }
+  }
+}

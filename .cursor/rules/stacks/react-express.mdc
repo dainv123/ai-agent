@@ -1,0 +1,11 @@
+---
+description: Express + React split template conventions
+globs: apps/**
+alwaysApply: false
+---
+
+# react-express conventions
+
+- API: `apps/api/src/app.ts` (Express)
+- React pages: `apps/web/src/pages/`
+- Dev: `pnpm dev` (web :5173, api :3001)

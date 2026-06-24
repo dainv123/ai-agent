@@ -1,0 +1,9 @@
+---
+description: Mỗi slice/feature phải có test
+alwaysApply: true
+---
+
+# Test required
+
+- Mỗi vertical slice hoặc feature cycle: ít nhất 1 unit test + cập nhật e2e nếu có flow UI mới.
+- Không báo "xong" khi `pnpm test` chưa pass.

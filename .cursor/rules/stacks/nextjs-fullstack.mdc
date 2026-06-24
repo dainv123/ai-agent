@@ -1,0 +1,12 @@
+---
+description: Next.js fullstack monolith conventions
+globs: app/**
+alwaysApply: false
+---
+
+# nextjs-fullstack conventions
+
+- Pages: `app/page.tsx`, layouts `app/layout.tsx`
+- API routes: `app/api/*/route.ts`
+- Shared lib: `lib/`
+- Dev: `pnpm dev` (port 3000)

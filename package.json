@@ -1,0 +1,15 @@
+{
+  "name": "vibe-agent-framework",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "vibe": "node packages/cli/bin/vibe.js",
+    "test:templates": "pnpm test:vue-hono && pnpm test:react-express && pnpm test:nextjs",
+    "test:vue-hono": "pnpm --dir packages/templates/vue-hono test:unit",
+    "test:react-express": "pnpm --dir packages/templates/react-express test:unit",
+    "test:nextjs": "pnpm --dir packages/templates/nextjs-fullstack test:unit"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

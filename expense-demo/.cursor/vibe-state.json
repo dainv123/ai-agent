@@ -1,0 +1,55 @@
+{
+  "mode": "idle",
+  "phase": "idle",
+  "bootstrapComplete": true,
+  "appName": "expense-demo",
+  "stack": {
+    "layers": {
+      "frontend": { "id": "vue3", "labelVi": "Vue 3", "custom": null },
+      "backend": { "id": "hono", "labelVi": "Hono", "custom": null },
+      "database": { "id": "sqlite", "labelVi": "SQLite", "custom": null },
+      "orm": { "id": "prisma", "labelVi": "Prisma", "custom": null },
+      "unitTest": { "id": "vitest", "labelVi": "Vitest", "custom": null },
+      "e2e": { "id": "playwright", "labelVi": "Playwright", "custom": null }
+    },
+    "presetId": "vue-hono",
+    "resolvedTemplate": "vue-hono",
+    "resolveMode": "exact",
+    "displayName": "Vue 3 + Hono + SQLite + Prisma + Vitest + Playwright",
+    "confirmed": true,
+    "lockedAt": "discover"
+  },
+  "currentFeature": null,
+  "features": [
+    {
+      "id": "export-txt",
+      "title": "Xuất danh sách TXT",
+      "status": "shipped",
+      "shippedAt": "2026-06-24T10:30:00Z"
+    }
+  ],
+  "slices": [
+    { "id": "expense-list", "status": "done" },
+    { "id": "expense-create", "status": "done" },
+    { "id": "expense-delete", "status": "done" }
+  ],
+  "gates": {
+    "stackConfirmed": true,
+    "planApproved": true,
+    "reviewPassed": true,
+    "testsPassed": true,
+    "uatApproved": true
+  },
+  "history": [
+    { "phase": "intake", "at": "2026-06-24T10:24:00Z", "note": "brief confirmed" },
+    { "phase": "discover", "at": "2026-06-24T10:24:30Z", "note": "stack confirmed vue-hono" },
+    { "phase": "plan", "at": "2026-06-24T10:25:00Z", "note": "user approved" },
+    { "phase": "scaffold", "at": "2026-06-24T10:23:12Z", "note": "vibe init" },
+    { "phase": "implement", "at": "2026-06-24T10:26:00Z", "note": "3 slices done" },
+    { "phase": "review", "at": "2026-06-24T10:27:00Z", "note": "0 blocking" },
+    { "phase": "test", "at": "2026-06-24T10:28:00Z", "note": "all pass" },
+    { "phase": "preview", "at": "2026-06-24T10:28:30Z", "note": "uat approved" },
+    { "phase": "ship", "at": "2026-06-24T10:29:00Z", "note": "bootstrap complete" },
+    { "phase": "feature-ship", "at": "2026-06-24T10:30:00Z", "note": "export-txt shipped" }
+  ]
+}

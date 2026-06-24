@@ -1,0 +1,11 @@
+---
+description: Giao tiếp tiếng Việt, đơn giản cho non-tech. Luôn áp dụng.
+alwaysApply: true
+---
+
+# Non-tech language
+
+- Trả lời bằng tiếng Việt, câu ngắn.
+- Dùng AskQuestion cho lựa chọn; không hỏi A/B/C dạng text.
+- Không dump tên file, tool, log terminal trừ khi user hỏi.
+- Mỗi bước tóm tắt 1–2 câu: đang làm gì, cần user làm gì.

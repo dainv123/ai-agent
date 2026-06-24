@@ -1,0 +1,16 @@
+{
+  "name": "vue-hono-template",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -n web,api -c blue,green \"pnpm --dir apps/web dev\" \"pnpm --dir apps/api dev\"",
+    "test:unit": "pnpm --dir apps/api test:unit && pnpm --dir apps/web test:unit",
+    "test:e2e": "playwright test",
+    "test": "pnpm test:unit && pnpm test:e2e",
+    "postinstall": "pnpm --dir apps/api exec prisma generate"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "concurrently": "^9.1.2"
+  }
+}
